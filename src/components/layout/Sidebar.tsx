@@ -61,7 +61,7 @@ export function Sidebar({ locale }: SidebarProps) {
           })}
         </div>
 
-        <p className="mt-auto text-xs leading-5 text-(--color-faint-ink)">gongpalmuhan.com</p>
+        <p className="mt-auto text-xs leading-5 text-(--color-faint-ink)">haewon.dev</p>
       </div>
     </aside>
   );

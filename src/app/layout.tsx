@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     template: "%s | 김해원",
   },
   description: "신입 프론트엔드 개발자 김해원의 포트폴리오입니다.",
-  metadataBase: new URL("https://gongpalmuhan.com"),
+  metadataBase: new URL("https://haewon.dev"),
 };
 
 export default function RootLayout({
