@@ -44,10 +44,10 @@ export const projects: Project[] = [
     period: '2025.12',
     affiliation: '주식회사 프랜더 (프론트엔드 인턴)',
     team: '개발팀',
-    role: '프론트엔드 구현',
+    role: '풀스택 구현',
     status: '서비스 운영 중',
     contribution:
-      'Django 화면을 React로 분리하고 다국어 UI를 적용했습니다. 차시별 채팅 구현을 통합하고 데이터 조회, AI 요청 구성, 트랜잭션 경계를 개선했습니다.',
+      'Django 템플릿으로 만든 화면을 React로 옮기고 다국어 UI를 적용했습니다. Django 서버에서는 차시별 채팅 코드를 통합하고 이미지 생성에 실패해도 대화 기록이 남도록 저장 방식을 바꿨습니다.',
     stack: ['React', 'TypeScript', 'Django', 'GitHub Actions'],
     links: [
       { kind: 'service', label: 'DreamPath', href: 'https://multi.dreampathai.kr/en' },
@@ -66,7 +66,7 @@ export const projects: Project[] = [
     status: '웹 배포',
     award: '우수상 (3등)',
     contribution:
-      'API 응답을 검증하고 화면에서 쓸 모델로 바꾸는 공통 코드를 만들었습니다. 팀원들과 같은 규칙으로 40개 API 경로를 연결했습니다.',
+      'API 응답을 검증하고 화면에서 쓸 모델로 바꾸는 공통 코드를 만들었습니다. 팀원들과 같은 규칙으로 41개 API 경로를 연결했습니다.',
     stack: ['React', 'TypeScript', 'TanStack Query', 'Orval', 'Zod'],
     links: [
       { kind: 'service', label: '서비스', href: 'https://brifo.ai.kr' },
