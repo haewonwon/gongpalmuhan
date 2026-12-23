@@ -1,5 +1,6 @@
 import { ProjectCard } from '@/components/project/ProjectCard';
 import { LinkButton } from '@/components/ui/LinkButton';
+import { ProfileLinks } from '@/components/ui/ProfileLinks';
 import { SectionTitle } from '@/components/ui/SectionTitle';
 import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
@@ -22,16 +23,7 @@ export default async function Home({ params }: HomePageProps) {
           title={`${profile.title} ${profile.name}입니다.`}
           description={profile.summary}
         >
-          <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <LinkButton href={profile.resume} external>
-              이력서
-            </LinkButton>
-            <LinkButton href={`/${locale}/projects`}>프로젝트</LinkButton>
-            <LinkButton href={profile.github} external>
-              GitHub
-            </LinkButton>
-            <LinkButton href={`mailto:${profile.email}`}>이메일</LinkButton>
-          </div>
+          <ProfileLinks />
         </SectionTitle>
       </section>
 

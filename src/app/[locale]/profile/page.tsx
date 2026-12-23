@@ -1,4 +1,4 @@
-import { LinkButton } from '@/components/ui/LinkButton';
+import { ProfileLinks } from '@/components/ui/ProfileLinks';
 import { SectionTitle } from '@/components/ui/SectionTitle';
 import { profile, type TimelineItem } from '@/data/profile';
 import { getProject } from '@/data/projects';
@@ -84,15 +84,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
         title="Profile"
         description="경력과 활동, 교육 이력입니다."
       >
-        <div className="flex flex-wrap gap-x-5 gap-y-2">
-          <LinkButton href={profile.resume} external>
-            이력서 PDF
-          </LinkButton>
-          <LinkButton href={profile.github} external>
-            GitHub
-          </LinkButton>
-          <LinkButton href={`mailto:${profile.email}`}>{profile.email}</LinkButton>
-        </div>
+        <ProfileLinks />
       </SectionTitle>
 
       <ProfileSection title="경력">
