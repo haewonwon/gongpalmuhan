@@ -82,7 +82,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
     <div className="space-y-12">
       <SectionTitle
         title="Profile"
-        description="경력과 활동, 교육 이력입니다."
+        description={profile.summary}
       >
         <ProfileLinks />
       </SectionTitle>
