@@ -38,6 +38,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'dreampath-innoworks',
+    title: 'DreamPath / InnoLAB',
+    summary: 'AI와 대화하며 결과를 시각화하는 웹 서비스 2종',
+    period: '2025.12',
+    affiliation: '주식회사 프랜더 (프론트엔드 인턴)',
+    team: '개발팀',
+    role: '프론트엔드 구현',
+    status: '서비스 운영 중',
+    contribution:
+      'Django 화면을 React로 분리하고 다국어 UI를 적용했습니다. 차시별 채팅 구현을 통합하고 데이터 조회, AI 요청 구성, 트랜잭션 경계를 개선했습니다.',
+    stack: ['React', 'TypeScript', 'Django', 'GitHub Actions'],
+    links: [
+      { kind: 'service', label: 'DreamPath', href: 'https://multi.dreampathai.kr/en' },
+      { kind: 'service', label: 'InnoLAB', href: 'https://multi.innoworks.kr/en' },
+    ],
+    featured: true,
+  },
+  {
     slug: 'brifo',
     title: 'BRIFO',
     summary: 'AI 사원의 보고서를 읽고 게임처럼 투자 판단을 연습하는 웹 서비스',
@@ -70,24 +88,6 @@ export const projects: Project[] = [
       'React Native 앱의 화면 구현부터 소셜 로그인, API 연동, 배포까지 혼자 맡았습니다. 변경한 파일에 따라 Preview Build와 EAS Update를 나눠 실행하도록 구성했습니다.',
     stack: ['React Native', 'TypeScript', 'Expo / EAS', 'TanStack Query', 'GitHub Actions'],
     links: [{ kind: 'repo', label: 'GitHub', href: 'https://github.com/unplan-tave/unplan-app' }],
-    featured: true,
-  },
-  {
-    slug: 'dreampath-innoworks',
-    title: 'DreamPath / InnoLAB',
-    summary: 'AI와 대화하며 결과를 시각화하는 웹 서비스 2종',
-    period: '2025.12',
-    affiliation: '주식회사 프랜더 (프론트엔드 인턴)',
-    team: '개발팀',
-    role: '프론트엔드 구현',
-    status: '서비스 운영 중',
-    contribution:
-      'Django 화면을 React로 분리하고 다국어 UI를 적용했습니다. 차시별 채팅 구현을 통합하고 데이터 조회, AI 요청 구성, 트랜잭션 경계를 개선했습니다.',
-    stack: ['React', 'TypeScript', 'Django', 'GitHub Actions'],
-    links: [
-      { kind: 'service', label: 'DreamPath', href: 'https://multi.dreampathai.kr/en' },
-      { kind: 'service', label: 'InnoLAB', href: 'https://multi.innoworks.kr/en' },
-    ],
     featured: true,
   },
 ];

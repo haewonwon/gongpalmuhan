@@ -28,9 +28,9 @@ const email = 'khcw1029@daum.net';
 export const profile = {
   name: '김해원',
   title: '프론트엔드 개발자',
-  /** 이력서 상단 소개와 같은 문장입니다. */
+  /** 홈 상단 소개입니다. */
   summary:
-    'React와 TypeScript로 웹 서비스를 개발합니다.\nAPI 명세가 자주 바뀌는 프로젝트에서 연동 규칙을 정하고 팀원들과 40개 API 경로를 연결했습니다.',
+    'React와 TypeScript로 화면을 만들고, 데이터가 잘못 표시되면 API 응답과 서버 설정까지 살펴봅니다.\nBRIFO에서는 백엔드 팀과 시간대 처리 방식을 맞춰 9시간씩 어긋나던 출석 시각을 바로잡았습니다.',
   location: 'Incheon, Korea',
   email,
   github,
